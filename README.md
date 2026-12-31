@@ -1,15 +1,15 @@
 # Bowden Spratt Games
 
-[Browse the free game collection](https://bowden-spratt-games.pages.dev/) · [Watch gameplay trailers](https://bowden-spratt-games.pages.dev/trailers/)
+[Browse the free game collection](https://games.byronwade.com/) · [Watch gameplay trailers](https://games.byronwade.com/trailers/)
 
 Choose a game to see footage, controls and installation instructions. All four are free to play.
 
 | Game | Where to play | Current release |
 | --- | --- | --- |
-| [Hollowveil](https://bowden-spratt-games.pages.dev/games/hollowveil/) | Windows x64 · Solo or local co-op | [War Alpha 5.3.1](https://github.com/byronwade/bowden-spratt-games/releases/tag/hollowveil-5.3.1) |
-| [Dead Frequency](https://bowden-spratt-games.pages.dev/games/dead-frequency/) | [Play online](https://dead-frequency-play.pages.dev/) · Desktop WebGPU | [Offline playtest](https://github.com/byronwade/bowden-spratt-games/releases/tag/dead-frequency-10d5fca6db) |
-| [Bannerwake](https://bowden-spratt-games.pages.dev/games/bannerwake/) | Windows x64 · Solo or LAN | [Standard and Council editions](https://github.com/byronwade/bowden-spratt-games/releases/tag/bannerwake-e85ffc9656) |
-| [Rebuzzle](https://bowden-spratt-games.pages.dev/games/rebuzzle/) | Web · iOS in testing | [Play the daily puzzle](https://rebuzzle.byronwade.com/) |
+| [Hollowveil](https://games.byronwade.com/games/hollowveil/) | Windows x64 · Solo or local co-op | [War Alpha 5.3.1](https://github.com/byronwade/bowden-spratt-games/releases/tag/hollowveil-5.3.1) |
+| [Dead Frequency](https://games.byronwade.com/games/dead-frequency/) | [Play online](https://dead-frequency-play.pages.dev/) · Desktop WebGPU | [Offline playtest](https://github.com/byronwade/bowden-spratt-games/releases/tag/dead-frequency-10d5fca6db) |
+| [Bannerwake](https://games.byronwade.com/games/bannerwake/) | Windows x64 · Solo or LAN | [Standard and Council editions](https://github.com/byronwade/bowden-spratt-games/releases/tag/bannerwake-e85ffc9656) |
+| [Rebuzzle](https://games.byronwade.com/games/rebuzzle/) | Web · iOS in testing | [Play the daily puzzle](https://rebuzzle.byronwade.com/) |
 
 ## Download a game
 
