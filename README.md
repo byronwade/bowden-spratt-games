@@ -1,4 +1,4 @@
-# Bowden Spratt Games
+# Wade’s Games
 
 [Browse the free game collection](https://games.byronwade.com/) · [Watch gameplay trailers](https://games.byronwade.com/trailers/)
 
@@ -7,9 +7,15 @@ Choose a game to see footage, controls and installation instructions. All four a
 | Game | Where to play | Current release |
 | --- | --- | --- |
 | [Hollowveil](https://games.byronwade.com/games/hollowveil/) | Windows x64 · Solo or local co-op | [War Alpha 5.3.1](https://github.com/byronwade/bowden-spratt-games/releases/tag/hollowveil-5.3.1) |
-| [Dead Frequency](https://games.byronwade.com/games/dead-frequency/) | [Play online](https://dead-frequency-play.pages.dev/) · Desktop WebGPU | [Offline playtest](https://github.com/byronwade/bowden-spratt-games/releases/tag/dead-frequency-10d5fca6db) |
+| [Dead Frequency](https://games.byronwade.com/games/dead-frequency/) | Windows · WebGPU · [Play in browser](https://dead-frequency-play.pages.dev/) | [Offline playtest](https://github.com/byronwade/bowden-spratt-games/releases/tag/dead-frequency-10d5fca6db) |
 | [Bannerwake](https://games.byronwade.com/games/bannerwake/) | Windows x64 · Solo or LAN | [Standard and Council editions](https://github.com/byronwade/bowden-spratt-games/releases/tag/bannerwake-e85ffc9656) |
-| [Rebuzzle](https://games.byronwade.com/games/rebuzzle/) | Web · iOS in testing | [Play the daily puzzle](https://rebuzzle.byronwade.com/) |
+| [Rebuzzle](https://games.byronwade.com/games/rebuzzle/) | Web · iOS via TestFlight | [Play the daily puzzle](https://rebuzzle.byronwade.com/) |
+
+## Where to play
+
+Hollowveil, Dead Frequency and Bannerwake are free Windows playtests. Steam, Linux and macOS are coming soon. The Dead Frequency download opens in Chrome or Edge with WebGPU and works offline after extraction.
+
+Play Rebuzzle on the web, or open your invitation on iPhone to install the iOS build through [TestFlight](https://testflight.apple.com/).
 
 ## Download a game
 
